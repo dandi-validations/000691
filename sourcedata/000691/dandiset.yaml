@@ -1,0 +1,157 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.4/context.json
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0000411
+  name: visual cortex
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/UBERON_0008930
+  name: somatosensory cortex
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/UBERON_0000956
+  name: cerebral cortex
+  schemaKey: Anatomy
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Scherrer, Joseph R.; Lynch, Galen F.; Zhang, Jie J.; Fee, Michale S. (2026)
+  An optical design enabling lightweight and large field-of-view head-mounted microscopes
+  (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000691/draft
+contributor:
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  email: joebob@mit.edu
+  identifier: 0000-0003-0424-3483
+  includeInCitation: true
+  name: Scherrer, Joseph R.
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  identifier: 0000-0003-4307-0247
+  includeInCitation: true
+  name: Lynch, Galen F.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  identifier: 0000-0002-9089-1462
+  includeInCitation: true
+  name: Zhang, Jie J.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  email: fee@mit.edu
+  identifier: 0000-0001-7539-1745
+  includeInCitation: true
+  name: Fee, Michale S.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- awardNumber: 542977ASPI
+  contactPoint: []
+  identifier: https://ror.org/01cmst727
+  includeInCitation: false
+  name: Simons Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R21 EY028381-01
+  contactPoint: []
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: false
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- contactPoint: []
+  identifier: https://ror.org/003ghvj67
+  includeInCitation: false
+  name: McKnight Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- contactPoint: []
+  includeInCitation: false
+  name: Harold and Ruth Newman Family Hertz Graduate Fellowship
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  identifier: 0000-0001-6615-1360
+  includeInCitation: false
+  name: Weigl, Szonja
+  roleName:
+  - dcite:DataCurator
+  schemaKey: Person
+dateCreated: '2023-10-30T15:17:41.803046+00:00'
+description: "Here we present a fluorescence microscope light path that enables imaging,
+  during free behavior, of thousands of neurons in mice and hundreds of neurons in
+  juvenile songbirds. The light path eliminates traditional illumination optics, allowing
+  for head-mounted microscopes that have both a lower weight and a larger field of
+  view (FOV) than previously possible. Using this light path, we designed two microscopes:
+  one optimized for FOV (~4 mm FOV; 1.4 g), and the other optimized for weight (1.0
+  mm FOV; 1.0 g). \nThis dataset includes the calcium imaging data from one mouse
+  recorded with our microscope optimized for FOV (Kiloscope). For this experiment,
+  we stereotactically located a region of the mouse brain at coordinates associated
+  with primary visual and somatosensory regions, performed approximately 20 viral
+  injections of GCaMP7f across a 4-mm-diameter region of cortex, and then implanted
+  a 4-mm-diameter glass window in the skull. After letting each mouse recover, we
+  installed our head-mounted microscope and allowed it to freely explore a circular
+  maze while recording calcium activity for several minutes."
+ethicsApproval: []
+id: DANDI:000691/draft
+identifier: DANDI:000691
+keywords: []
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000691/versions/draft/assets/
+name: An optical design enabling lightweight and large field-of-view head-mounted
+  microscopes
+relatedResource:
+- identifier: An optical design enabling lightweight and large field-of-view head-mounted
+    microscopes
+  name: An optical design enabling lightweight and large field-of-view head-mounted
+    microscopes
+  relation: dcite:IsDescribedBy
+  repository: Nature Methods
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1038/s41592-023-01806-1
+- name: fee-lab-to-nwb
+  relation: dcite:IsSupplementedBy
+  repository: GitHub
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/catalystneuro/fee-lab-to-nwb
+- name: Feescope-Paper-Code
+  relation: dcite:IsSupplementedBy
+  repository: GitHub
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/FeeLab/Feescope-Paper-Code
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.4
+url: https://dandiarchive.org/dandiset/000691/draft
+version: draft
+wasGeneratedBy: []
